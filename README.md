@@ -20,6 +20,7 @@ scoop install robbydf_scoop-extras/<app_name>
 | [slackcli](bucket/slackcli.json) | Command-line tool for interacting with Slack workspaces and channels | [![Version](https://img.shields.io/github/v/release/shaharia-lab/slackcli)](https://github.com/shaharia-lab/slackcli/releases) |
 | [gcx](bucket/gcx.json) | CLI for managing Grafana and Grafana Cloud resources | [![Version](https://img.shields.io/github/v/release/grafana/gcx)](https://github.com/grafana/gcx/releases) |
 | [ms365-cli](bucket/ms365-cli.json) | A fast, scriptable CLI for Microsoft 365 via the Microsoft Graph API | [![Version](https://img.shields.io/github/v/release/jjuanrivvera/ms365-cli)](https://github.com/jjuanrivvera/ms365-cli/releases) |
+| [claude-hookbell](bucket/claude-hookbell.json) | Phone alerts for Claude Code via Slack and/or Telegram | [![Version](https://img.shields.io/github/v/release/robbydf/claude-hookbell)](https://github.com/robbydf/claude-hookbell/releases) |
 
 ## Updating
 
